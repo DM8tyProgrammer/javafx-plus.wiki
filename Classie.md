@@ -1,0 +1,1 @@
+Classie is a utility, inspired by classie.js
