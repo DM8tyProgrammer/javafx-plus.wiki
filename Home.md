@@ -6,3 +6,7 @@ In this wiki you will find in-depth documentation of component developed as part
 
 ### Components
 * [BreadCrumb](https://github.com/theBeacon/javafx-plus/wiki/BreadCrumb)
+
+### Utility
+* Classie
+* ButtonBuilder
