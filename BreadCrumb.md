@@ -1,3 +1,4 @@
+BreadCrumb is a collection of links which depicts user's navigation trail.
 
 ## Using BreadCrumb
 
