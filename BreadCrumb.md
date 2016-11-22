@@ -15,7 +15,7 @@ BreadCrumb needs to be wrapped in some container for sizing purpose. A breadcrum
 ```
 
 ```java 
-breadCrumb.addButton(new Button("A"),new Button("B"),new Button("C"));
+breadCrumb.addButtons(new Button("A"),new Button("B"),new Button("C"));
 ````
 
 #### Result
