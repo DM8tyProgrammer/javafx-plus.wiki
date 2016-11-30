@@ -5,7 +5,7 @@ In this wiki, you will find in-depth documentation of component developed as par
 ### Components
 * [BreadCrumb](https://github.com/theBeacon/javafx-plus/wiki/BreadCrumb)
 * [ButtonGroup](https://github.com/theBeacon/javafx-plus/wiki/ButtonGroup)
-* InputGroup
+* [InputGroup](https://github.com/theBeacon/javafx-plus/wiki/Input-Group)
 
 ### Utility
 * Classie
