@@ -24,9 +24,12 @@ here is what above code produces
 ![breadcrumb](http://i.giphy.com/l2JhrPb0gpB4G28cE.gif)
 
 
-## Deep Dive
-Each breadcrumb uses separator factory which **produces** separator (label or image) which separate two adjacent buttons. There are two separator factory shipped with code 
-1. ImageSeparatorFactory : inserts a image between buttons
+### Deep Dive
+
+#### separator Factory
+Each breadcrumb uses separator factory which **produces** separator (label or image) which separate two adjacent buttons. There are two separator factory shipped with code :
+
+1. ImageSeparatorFactory : inserts a image between buttons.
 2. LabelSeparatorFactory : inserts a label between buttons.
 
 By default, code user ImageSepratorFactory which inserts _arrow shaped image_ between two buttons.
