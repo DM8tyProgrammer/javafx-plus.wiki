@@ -26,8 +26,8 @@ here is what above code produces
 
 ### Deep Dive
 
-#### separator Factory
-Each breadcrumb uses separator factory which **produces** separator (label or image) which separate two adjacent buttons. There are two separator factory shipped with code :
+#### Separator Factory aka Template for separator
+Each breadcrumb uses a separator factory which **produces** separator (label or image) node two adjacent buttons. There are two separator factory shipped with code :
 
 1. ImageSeparatorFactory : inserts a image between buttons.
 2. LabelSeparatorFactory : inserts a label between buttons.
@@ -36,9 +36,8 @@ By default, code user ImageSepratorFactory which inserts _arrow shaped image_ be
 
 **Separator Factory can be set to produce any node/shape but if it is set then it must produces node/shape on each call of its**
 
-If there is no need of separator, separatorFactory must be set null.
+If there is no need of separator, separatorFactory must be set `null`.
 
 ## Styling BreadCrumb
 
 ![bread crumb styling](http://i.imgur.com/7Ez1utn.png)
-
