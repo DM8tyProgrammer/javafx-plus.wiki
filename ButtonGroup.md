@@ -1,6 +1,6 @@
 ButtonGroup is a set of buttons sharing single theme of functionality. Visually, All buttons are fused altogether to give a impression of a unit or group. 
 
-Fast Track 
+## Fast Track 
 
 ### 
 ```java
