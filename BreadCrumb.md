@@ -32,10 +32,10 @@ here is what above code produces
 #### Separator Factory aka Template for separator
 Each breadcrumb uses a separator factory which **produces** separator (label or image) node two adjacent buttons. There are two separator factory shipped with code :
 
-1. ImageSeparatorFactory : inserts a image between buttons.
-2. LabelSeparatorFactory : inserts a label between buttons.
+1. ImageSeparatorFactory : inserts a image between buttons. [(javadoc)](http://bit.ly/2gzRFQC)
+2. LabelSeparatorFactory : inserts a label between buttons. [(javadoc)](http://bit.ly/2henqme)
 
-By default, code user ImageSeparatorFactory which inserts _arrow shaped image_ between two buttons.
+By default, code uses ImageSeparatorFactory which inserts _arrow shaped image_ between two buttons.
 
 **Separator Factory can be set to produce any node/shape but if it is set then it must produces node/shape on each call of its.**
 
