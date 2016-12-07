@@ -9,4 +9,4 @@ In this wiki, you will find in-depth documentation of component developed as par
 
 ### Utility
 * [Classie] (https://github.com/theBeacon/javafx-plus/wiki/Classie) [(javadoc)](http://bit.ly/2gAXBsE)
-* ButtonBuilder [(javadoc)](http://bit.ly/2gR2qAY)
+* ButtonBuilder [(javadoc)](http://bit.ly/2g8ZHiz)
