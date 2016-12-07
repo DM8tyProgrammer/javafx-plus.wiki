@@ -8,5 +8,5 @@ In this wiki, you will find in-depth documentation of component developed as par
 * [InputGroup](https://github.com/theBeacon/javafx-plus/wiki/Input-Group)
 
 ### Utility
-* Classie
-* ButtonBuilder
+* [Classie] (https://github.com/theBeacon/javafx-plus/wiki/Classie) [(javadoc)](http://bit.ly/2gAXBsE)
+* ButtonBuilder [(javadoc)](http://bit.ly/2gR2qAY)
