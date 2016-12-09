@@ -19,7 +19,6 @@ bg.addButtons(new Button("AAAAA"),new Button("BBB"),new Button("C"));
 
 #### Orientation
 ButtonGroup can be laid horizontally or vertically. By default, orientation is set to `ButtonGroup.Orientation.HORIZONTAL`. 
-Whenever there is a switch between orientation all the child moved to selected orientation.
 
 ```java
 buttonGroup.setOrientation(ButtonGroup.Orientation.HORIZONTAL); // for horizontal 
