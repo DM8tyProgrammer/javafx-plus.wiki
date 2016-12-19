@@ -3,6 +3,7 @@
  + Breadcrumb
  + Buttongroup
  + Inputgroup
+ + MaskedInput
 
 * Utility
  + Classie
