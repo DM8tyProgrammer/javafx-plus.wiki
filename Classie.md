@@ -1,5 +1,6 @@
 Classie is a utility/helper class which is inspired by popular classie.js. It allows checking adding, removing and toggling of Style classes of a node.
 
+[Note: It may hurt OOPS lingo]
 
 To check styleclass(es) 
 ```java
